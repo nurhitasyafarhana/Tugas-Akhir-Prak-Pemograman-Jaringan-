@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard User — SIAGA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/dashboard-user.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- WAJIB: config dulu baru guard -->
+  <script src="js/config.js"></script>
+  <script src="js/guard.js"></script>
+</head>
+<body>
+
+<div class="header">
+  <div class="container header-flex">
+    <h1><i class="fa-solid fa-landmark"></i> SIAGA SUMBAR</h1>
+    <div class="nav">
+      <a href="#" onclick="logout()">
+        <i class="fa-solid fa-right-from-bracket"></i> Logout
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="container dashboard">
+
+  <div class="welcome-card">
+    <h2>Selamat Datang</h2>
+    <p>Sampaikan aduan Anda dan pantau penanganannya secara transparan.</p>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3><i class="fa-solid fa-robot"></i> Asisten SIAGA</h3>
+
+      <div id="box-chatbot" class="chat-box">
+        <div class="chat-bubble bot">Silakan tanya apa saja 👋</div>
+      </div>
+
+      <div class="chat-input">
+        <input id="chatbot-input" placeholder="Tanyakan sesuatu..."
+              onkeypress="if(event.key==='Enter') kirimChatbot()">
+        <button onclick="kirimChatbot()">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="card action-card">
+      <h3><i class="fa-solid fa-bolt"></i> Aksi Cepat</h3>
+      <button class="btn-primary" onclick="window.location.href='pengaduan.html'">
+        <i class="fa-solid fa-pen-to-square"></i> Ajukan Laporan
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3><i class="fa-solid fa-clock-rotate-left"></i> Riwayat Laporan</h3>
+    <div id="list-laporan">
+      <p class="muted">Memuat laporan...</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  © 2025 SIAGA SUMBAR – Pemerintah Provinsi Sumatera Barat
+</div>
+
+<!-- Socket.IO harus dari BACKEND -->
+<script src="https://siaga-backend-production.up.railway.app/socket.io/socket.io.js"></script>
+<script src="js/dashboard-user.js"></script>
+</body>
+</html>

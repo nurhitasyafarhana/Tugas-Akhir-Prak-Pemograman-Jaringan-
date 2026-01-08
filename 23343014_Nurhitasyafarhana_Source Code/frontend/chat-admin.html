@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Admin — SIAGA</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Proteksi admin -->
+  <script src="js/guard-admin.js"></script>
+
+  <style>
+    .chat-box {
+      border: 1px solid #ccc;
+      height: 320px;
+      overflow-y: auto;
+      padding: 10px;
+      background: #f5f7fa;
+      margin-bottom: 10px;
+    }
+    .bubble {
+      max-width: 70%;
+      padding: 8px;
+      margin: 6px 0;
+      border-radius: 8px;
+    }
+    .bubble.admin {
+      background: #d1ecf1;
+      margin-left: auto;
+    }
+    .bubble.pelapor {
+      background: #e2e3e5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <div class="container">
+    <h1><i class="fa-solid fa-comments"></i> Chat Admin</h1>
+    <div class="nav">
+      <a href="dashboard-admin.html">Dashboard</a>
+      <a href="login.html" onclick="logout()">Logout</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h3>Chat Laporan</h3>
+
+    <div id="box-chat" class="chat-box"></div>
+
+    <div style="display:flex; gap:6px;">
+      <input id="pesan" placeholder="Tulis balasan..." style="flex:1;">
+      <button onclick="kirimPesan()">
+        <i class="fa-solid fa-paper-plane"></i> Kirim
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  © 2025 SIAGA — Chat Admin
+</div>
+<script src="js/config.js"></script>
+<script src="https://siaga-backend-production.up.railway.app/socket.io/socket.io.js"></script>
+<script src="js/chat_admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+.hero {
+  background: linear-gradient(rgba(183,28,28,.9), rgba(139,0,0,.85)),
+              url("https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200");
+  background-size: cover;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.stats-section {
+  background: white;
+  margin-top: -40px;
+  padding: 50px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 30px;
+}
+
+.stat-box {
+  background: #fff;
+  padding: 30px;
+  border-left: 4px solid var(--merah-utama);
+  text-align: center;
+  border-radius: 12px;
+}
+
+.feature-box {
+  background: white;
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  border-top: 4px solid var(--merah-utama);
+}
+
+/* FOOTER */
+    .footer {
+      background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+      color: white;
+      padding: 40px 0 20px;
+      margin-top: 60px;
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-bottom: 30px;
+    }
+    
+    .footer-section h4 {
+      font-size: 18px;
+      margin-bottom: 16px;
+      color: white;
+      font-weight: 600;
+    }
+    
+    .footer-section p, .footer-section a {
+      font-size: 14px;
+      color: #bbb;
+      line-height: 1.8;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+    }
+    
+    .footer-section a:hover {
+      color: #b71c1c;
+    }
+    
+    .footer-section i {
+      margin-right: 8px;
+      color: #b71c1c;
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid #444;
+      color: #999;
+      font-size: 13px;
+    }
+
+    /* ===============================
+   LAPORAN SELESAI (HOMEPAGE)
+================================ */
+
+.section.light {
+  background: #fafafa;
+  padding: 60px 0;
+}
+
+.section-title h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section-title h3::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(135deg, #b71c1c, #8b0000);
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 4px;
+}
+
+/* GRID CARD */
+#laporan-selesai {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.laporan-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border-top: 4px solid #4CAF50;
+}
+
+.laporan-card::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 120px;
+  height: 120px;
+  background: rgba(76, 175, 80, 0.08);
+  border-radius: 50%;
+}
+
+.laporan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* JUDUL */
+.laporan-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+/* DESKRIPSI / RINGKASAN */
+.laporan-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+/* BADGE STATUS */
+.laporan-card .badge {
+  display: inline-block;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #4CAF50, #388E3C);
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.3);
+}
+
+/* EMPTY STATE */
+#laporan-selesai:empty::after {
+  content: "Belum ada laporan yang selesai ditangani.";
+  display: block;
+  text-align: center;
+  color: #999;
+  font-style: italic;
+  padding: 40px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .section-title h3 {
+    font-size: 22px;
+  }
+
+  .laporan-card {
+    padding: 20px;
+  }
+
+  .laporan-title {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,2 @@
+https://github.com/ZuperGilz/siaga-backend
+https://github.com/ZuperGilz/siaga-frontend

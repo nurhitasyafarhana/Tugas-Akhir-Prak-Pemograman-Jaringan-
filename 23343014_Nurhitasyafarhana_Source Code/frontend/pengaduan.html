@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pengaduan Masyarakat — SIAGA</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- PROTEKSI LOGIN USER -->
+  <script src="js/guard.js"></script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<div class="header">
+  <div class="container">
+    <h1><i class="fa-solid fa-landmark"></i> SIAGA SUMBAR</h1>
+    <div class="nav">
+      <a href="dashboard-user.html">Dashboard</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CONTENT ================= -->
+<div class="container">
+  <div class="card">
+
+    <h2><i class="fa-solid fa-pen-to-square"></i> Form Pengaduan Masyarakat</h2>
+
+    <label>Judul Laporan</label>
+    <input id="judul" placeholder="Contoh: Jalan Rusak di Padang Barat">
+
+    <label>Deskripsi</label>
+    <textarea id="deskripsi" rows="4"
+      placeholder="Jelaskan kejadian secara detail (minimal 20 karakter)"></textarea>
+
+    <label>Kategori</label>
+    <select id="kategori">
+      <option value="Infrastruktur">Infrastruktur</option>
+      <option value="Lingkungan">Lingkungan</option>
+      <option value="Pelayanan Publik">Pelayanan Publik</option>
+    </select>
+
+    <label>Lokasi Kejadian</label>
+    <input id="lokasi" placeholder="Contoh: Kota Padang, Sumatera Barat">
+
+    <hr>
+
+    <!-- ================= DATA PENDUKUNG ================= -->
+    <label>Data Pendukung</label>
+    <div style="display:flex; gap:20px; margin-bottom:10px;">
+      <label><input type="radio" name="pendukung" value="foto" checked> Foto</label>
+      <label><input type="radio" name="pendukung" value="berita"> Berita</label>
+    </div>
+
+    <!-- FOTO -->
+    <div id="opsi-foto">
+      <input type="file" id="foto" accept="image/*">
+      <small>Format JPG/PNG, maksimal 5MB</small>
+
+      <div id="foto-status" class="upload-status"></div>
+
+      <div id="foto-preview" style="display:none; margin-top:10px;">
+        <img id="preview-img" style="max-width:200px; border-radius:8px;">
+      </div>
+    </div>
+
+    <!-- BERITA -->
+    <div id="opsi-berita" style="display:none;">
+      <input id="keyword" placeholder="Kata kunci berita">
+      <button type="button" onclick="cariBerita()">
+        <i class="fa-solid fa-magnifying-glass"></i> Cari Berita
+      </button>
+      <div id="hasil-berita" style="margin-top:15px;"></div>
+    </div>
+
+    <hr>
+
+    <!-- ACTION -->
+    <div style="display:flex; gap:10px; flex-wrap:wrap;">
+      <button id="btn-kirim" type="button" onclick="kirim()">
+        <i class="fa-solid fa-paper-plane"></i> Kirim Laporan
+      </button>
+
+      <button id="btn-chat" type="button" style="display:none;" disabled onclick="bukaChat()">
+        <i class="fa-solid fa-comments"></i> Chat Admin
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<div class="footer">
+  © 2025 SIAGA — Sistem Informasi Aduan Masyarakat
+</div>
+<script src="js/config.js"></script>
+<script src="https://siaga-backend-production.up.railway.app/socket.io/socket.io.js"></script>
+<script src="js/pengaduan.js"></script>
+
+</body>
+</html>

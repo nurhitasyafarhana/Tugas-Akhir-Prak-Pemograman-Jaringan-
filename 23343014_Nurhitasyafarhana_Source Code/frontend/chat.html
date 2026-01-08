@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat Pengaduan — SIAGA</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/chat-user.css">
+  <style>
+    #box-chat {
+      border: 1px solid #ccc;
+      height: 300px;
+      overflow-y: auto;
+      padding: 10px;
+      margin-bottom: 10px;
+      background: #f9f9f9;
+    }
+    .pesan {
+      margin-bottom: 6px;
+    }
+    .pelapor { color: #0b3c5d; }
+    .admin { color: #155724; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="container">
+      <h1>SIAGA — Chat Pengaduan</h1>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <h3>Komunikasi dengan Admin</h3>
+
+      <div id="box-chat"></div>
+
+      <input id="pesan" placeholder="Tulis pesan..." />
+      <button type="button" onclick="kirimPesan()">Kirim</button>
+    </div>
+  </div>
+
+  <!-- Socket.IO -->
+   <script src="js/config.js"></script>
+ <script src="https://siaga-backend-production.up.railway.app/socket.io/socket.io.js"></script>
+  <script src="/js/chat_pelapor.js"></script>
+</body>
+</html>

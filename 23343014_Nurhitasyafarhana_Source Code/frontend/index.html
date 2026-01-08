@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SIAGA SUMBAR — Sistem Informasi Aduan Masyarakat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/homepage.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <div class="container">
+    <div><i class="fa-solid fa-location-dot"></i> Pemerintah Provinsi Sumatera Barat</div>
+    <div><i class="fa-solid fa-phone"></i> (0751) 123456</div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container">
+    <div class="logo-section">
+      <div class="logo-sumbar"><i class="fa-solid fa-landmark"></i></div>
+      <div class="logo-text">
+        <h1>SIAGA SUMBAR</h1>
+        <p>Sistem Informasi Aduan Masyarakat</p>
+      </div>
+    </div>
+
+    <!-- NAVBAR DINAMIS -->
+    <nav class="nav" id="nav-auth">
+      <!-- diisi via JS -->
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <i class="fa-solid fa-shield-halved"></i>
+      Platform Resmi Pemerintah Provinsi Sumatera Barat
+    </div>
+    <h2>Suara Anda, Prioritas Kami</h2>
+    <p>Layanan pengaduan masyarakat berbasis web real-time untuk transparansi pelayanan publik.</p>
+    <div class="cta-buttons">
+      <a href="register.html" class="btn-primary">Laporkan Sekarang</a>
+      <a href="#fitur" class="btn-secondary">Pelajari Lebih Lanjut</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-box">
+        <i class="fa-solid fa-file-lines"></i>
+        <span class="stat-number" id="stat-total">0</span>
+        <span class="stat-label">Total Laporan</span>
+      </div>
+      <div class="stat-box">
+        <i class="fa-solid fa-hourglass-half"></i>
+        <span class="stat-number" id="stat-proses">0</span>
+        <span class="stat-label">Dalam Proses</span>
+      </div>
+      <div class="stat-box">
+        <i class="fa-solid fa-circle-check"></i>
+        <span class="stat-number" id="stat-selesai">0</span>
+        <span class="stat-label">Selesai Ditangani</span>
+      </div>
+      <div class="stat-box">
+        <i class="fa-solid fa-users"></i>
+        <span class="stat-number" id="stat-user">0</span>
+        <span class="stat-label">Pengguna Terdaftar</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="fitur">
+<!-- FITUR -->
+<div class="section" id="fitur">
+  <div class="container">
+    <div class="section-title">
+      <h3><i class="fa-solid fa-star"></i> Keunggulan Layanan</h3>
+      <p>Fitur-fitur unggulan untuk kemudahan pelaporan masyarakat</p>
+    </div>
+
+    <div class="features">
+      <div class="feature-box">
+        <i class="fa-solid fa-camera"></i>
+        <h4>Lapor dengan Foto</h4>
+        <p>Sertakan bukti visual untuk meningkatkan validitas laporan.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-bolt"></i>
+        <h4>Real-Time Update</h4>
+        <p>Status laporan diperbarui secara langsung.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-envelope"></i>
+        <h4>Notifikasi Email</h4>
+        <p>Pemberitahuan otomatis setiap perubahan status.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-robot"></i>
+        <h4>ChatBot Layanan</h4>
+        <p>Asisten virtual 24/7 untuk membantu masyarakat.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h4>Keamanan Data</h4>
+        <p>Data dilindungi dengan autentikasi Firebase.</p>
+      </div>
+
+      <div class="feature-box">
+        <i class="fa-solid fa-chart-line"></i>
+        <h4>Transparansi</h4>
+        <p>Setiap proses dapat dipantau secara terbuka.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+<!-- LAPORAN SELESAI -->
+<section class="section light">
+  <div class="container">
+    <div class="section-title">
+      <h3>Laporan yang Telah Ditangani</h3>
+    </div>
+    <div id="laporan-selesai" class="features"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<script src="js/config.js"></script>
+<script src="js/auth-ui.js"></script>
+<script src="js/homepage.js"></script>
+</body>
+<div class="footer">
+  <div class="container footer-content">
+    <div class="footer-section">
+      <h4>SIAGA SUMBAR</h4>
+      <p>
+        Platform resmi Pemerintah Provinsi Sumatera Barat
+        untuk layanan pengaduan masyarakat berbasis digital.
+      </p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Kontak</h4>
+      <p><i class="fa-solid fa-location-dot"></i> Padang, Sumatera Barat</p>
+      <p><i class="fa-solid fa-envelope"></i> info@siagasumbar.go.id</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 SIAGA SUMBAR — Pemerintah Provinsi Sumatera Barat
+  </div>
+</div>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Admin — SIAGA</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- WAJIB: config dulu baru guard -->
+  <script src="js/config.js"></script>
+  <script src="js/guard.js"></script>
+</head>
+<body>
+
+<div class="header">
+  <div class="container">
+    <h1><i class="fa-solid fa-landmark"></i> SIAGA — Admin</h1>
+    <div class="nav">
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h3><i class="fa-solid fa-chart-simple"></i> Ringkasan</h3>
+    <div id="statistik">Memuat...</div>
+  </div>
+
+  <div class="card">
+    <h3><i class="fa-solid fa-inbox"></i> Laporan Masuk</h3>
+    <div id="list-laporan-admin">Memuat...</div>
+  </div>
+
+  <div class="card">
+    <h3><i class="fa-solid fa-comments"></i> Pesan Masuk</h3>
+    <div id="list-chat-admin">Belum ada pesan</div>
+  </div>
+
+</div>
+
+<div class="footer">
+  © 2025 SIAGA — Dashboard Admin
+</div>
+
+<!-- Socket.IO harus dari BACKEND (bukan /socket.io/... di Vercel) -->
+<script src="https://siaga-backend-production.up.railway.app/socket.io/socket.io.js"></script>
+<script src="js/dashboard-admin.js"></script>
+</body>
+</html>
